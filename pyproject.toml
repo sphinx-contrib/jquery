@@ -49,7 +49,7 @@ name = "sphinxcontrib.jquery"
 include = [
     "AUTHORS",
     "CHANGES.rst",
-    "LICENCE",
+    "LICENSE",
     "tests/",
 ]
 
